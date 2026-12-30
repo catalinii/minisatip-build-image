@@ -1,4 +1,4 @@
-FROM ubuntu:25.04
+FROM ubuntu:24.04
 
 WORKDIR /tmp
 
@@ -7,7 +7,7 @@ RUN apt-get update && \
 	DEBIAN_FRONTEND=noninteractive apt-get install -y \
 	autoconf automake make libtool pkg-config gcc g++ \
 	wget git bzip2 zip curl cmake liblzma-dev xz-utils \
-	libssl-dev vdr-dev zlib1g-dev libxml2-dev \
+	libssl-dev vdr-dev zlib1g-dev libxml2-dev nlohmann-json3-dev \
 	binutils-arm-linux-gnueabihf gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf \
 	flex bison texinfo gawk \
 	linux-headers-generic linux-libc-dev-mipsel-cross && \
